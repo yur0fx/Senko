@@ -74,4 +74,4 @@ AI models download the first time you use them, so the installer stays small.
 Found a bug or have an idea? Use the **speech-bubble button** at the top of the panel
 to send it straight to me.
 
-Made by **yuro.m4a** · [TikTok](https://www.tiktok.com/@yuro.m4a)
+Made by **yur0fx** · [TikTok](https://www.tiktok.com/@yur0fx)
