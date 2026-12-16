@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.55.2**: fixes "didn't save frame 1" in After Effects 2020/2021, and adding layers past 3 hours.
 - **4.55.1**: Graph fits the curve on lots of keyframes and zooms in on a segment.
 - **4.55.0**: Layers section (Precomp each, Decomp, Duplicate, Rename, Sequence, Invert) and Copy style
   (Copy fx / Paste fx / Paste fitted).
