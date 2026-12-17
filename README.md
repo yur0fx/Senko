@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.57.0**: PlayStation and Xbox looks (Customize > Look), each with its own theme; Glass and Flat unchanged.
 - **4.56.4**: fixes "The fill/matte frames weren't found" on After Effects 2021.
 - **4.56.3**: fixes "The fill frames weren't found" in Content fill for names with [ ] in them.
 - **4.56.2**: fixes "The matte frames weren't found" on Object mask Apply for layers with [ ] in their name.
