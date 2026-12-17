@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.56.4**: fixes "The fill/matte frames weren't found" on After Effects 2021.
 - **4.56.3**: fixes "The fill frames weren't found" in Content fill for names with [ ] in them.
 - **4.56.2**: fixes "The matte frames weren't found" on Object mask Apply for layers with [ ] in their name.
 - **4.56.1**: Object mask rebuilt on [Sammie-Roto 2](https://github.com/Zarxrax/Sammie-Roto-2) (SAM 2.1 tracking +
