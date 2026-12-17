@@ -44,6 +44,8 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.56.1**: Object mask rebuilt on [Sammie-Roto 2](https://github.com/Zarxrax/Sammie-Roto-2) (SAM 2.1 tracking +
+  MatAnyone 2 matting for hair and soft edges), set up by Senko itself; learns from your applied masks.
 - **4.55.2**: fixes "didn't save frame 1" in After Effects 2020/2021, and adding layers past 3 hours.
 - **4.55.1**: Graph fits the curve on lots of keyframes and zooms in on a segment.
 - **4.55.0**: Layers section (Precomp each, Decomp, Duplicate, Rename, Sequence, Invert) and Copy style
