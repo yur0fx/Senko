@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.57.2**: After Effects 2021 fixes: Render Queue "Property is read-only" error, and "didn't save frame" when saving frames one at a time.
 - **4.57.1**: Graph keyframes mode fixes: CPY copies the curve again, and Apply works after adding a layer.
 - **4.57.0**: PlayStation and Xbox looks (Customize > Look), each with its own theme; Glass and Flat unchanged.
 - **4.56.4**: fixes "The fill/matte frames weren't found" on After Effects 2021.
