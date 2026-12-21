@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.59.4**: Watch opens in Brave (your own logins, Brave Shields) when Brave is installed; otherwise the Senko Watch panel like before.
 - **4.59.3**: Watch fix: fewer random restarts while a video plays.
 - **4.59.2**: Watch fix: videos no longer jump back to the home page after a few seconds.
 - **4.59.1**: Watch panels can be pinned: YouTube, TikTok, Instagram and Web are now real AE panels, drag the tab into your layout to dock them.
