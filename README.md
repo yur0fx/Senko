@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.60.1**: Brave panel: typing in Brave no longer sets off After Effects shortcuts.
 - **4.60.0**: Brave inside After Effects (Windows): Tools > Watch puts a real Brave window inside a Senko panel (your logins, Brave Shields), docks and resizes with it.
 - **4.59.4**: Watch opens in Brave (your own logins, Brave Shields) when Brave is installed; otherwise the Senko Watch panel like before.
 - **4.59.3**: Watch fix: fewer random restarts while a video plays.
