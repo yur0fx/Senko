@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.60.3**: Revert works again after Upscale, Frame interpolation and the Duplicate Frame Remover.
 - **4.60.2**: Brave panel fix: no more "Couldn't find the Senko panel on screen" after closing and reopening the panel.
 - **4.60.1**: Watch: YouTube, TikTok, Instagram and the web inside After Effects (Tools > Watch). On Windows a real Brave window sits inside a Senko panel (your logins, Brave Shields), docks and resizes with it; no Brave: AE's built-in browser.
 - **4.58.0**: Paste image: put a copied picture (screenshot, browser image, copied image/video files) into the comp at the playhead. PSTE button in Tools > Create, or Ctrl+V in the panel.
