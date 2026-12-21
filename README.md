@@ -44,13 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
-- **4.60.1**: Brave panel: typing in Brave no longer sets off After Effects shortcuts.
-- **4.60.0**: Brave inside After Effects (Windows): Tools > Watch puts a real Brave window inside a Senko panel (your logins, Brave Shields), docks and resizes with it.
-- **4.59.4**: Watch opens in Brave (your own logins, Brave Shields) when Brave is installed; otherwise the Senko Watch panel like before.
-- **4.59.3**: Watch fix: fewer random restarts while a video plays.
-- **4.59.2**: Watch fix: videos no longer jump back to the home page after a few seconds.
-- **4.59.1**: Watch panels can be pinned: YouTube, TikTok, Instagram and Web are now real AE panels, drag the tab into your layout to dock them.
-- **4.59.0**: Watch: YouTube, TikTok and Instagram in their own window inside After Effects (log in, stay logged in), plus Senko Web, a small browser. Tools > Watch.
+- **4.60.1**: Watch: YouTube, TikTok, Instagram and the web inside After Effects (Tools > Watch). On Windows a real Brave window sits inside a Senko panel (your logins, Brave Shields), docks and resizes with it; no Brave: AE's built-in browser.
 - **4.58.0**: Paste image: put a copied picture (screenshot, browser image, copied image/video files) into the comp at the playhead. PSTE button in Tools > Create, or Ctrl+V in the panel.
 - **4.57.3**: Content fill: big holes no longer refused with "The hole covers most of the picture", and a mask the wrong way round is flipped by Senko itself.
 - **4.57.2**: After Effects 2021 fixes: Render Queue "Property is read-only" error, and "didn't save frame" when saving frames one at a time.
