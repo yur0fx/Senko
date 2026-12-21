@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.59.3**: Watch fix: fewer random restarts while a video plays.
 - **4.59.2**: Watch fix: videos no longer jump back to the home page after a few seconds.
 - **4.59.1**: Watch panels can be pinned: YouTube, TikTok, Instagram and Web are now real AE panels, drag the tab into your layout to dock them.
 - **4.59.0**: Watch: YouTube, TikTok and Instagram in their own window inside After Effects (log in, stay logged in), plus Senko Web, a small browser. Tools > Watch.
