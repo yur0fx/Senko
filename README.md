@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.59.1**: Watch panels can be pinned: YouTube, TikTok, Instagram and Web are now real AE panels, drag the tab into your layout to dock them.
 - **4.59.0**: Watch: YouTube, TikTok and Instagram in their own window inside After Effects (log in, stay logged in), plus Senko Web, a small browser. Tools > Watch.
 - **4.58.0**: Paste image: put a copied picture (screenshot, browser image, copied image/video files) into the comp at the playhead. PSTE button in Tools > Create, or Ctrl+V in the panel.
 - **4.57.3**: Content fill: big holes no longer refused with "The hole covers most of the picture", and a mask the wrong way round is flipped by Senko itself.
