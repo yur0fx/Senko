@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.61.3**: Paste image no longer fails when another app is busy with the clipboard.
 - **4.61.2**: Revert on a Sequence says how to undo it.
 - **4.61.1**: A missing custom background is a tip now, not an error report.
 - **4.61.0**: Feedback and error reports also reach Senko's maker as private GitHub issues, so problems get fixed faster.
