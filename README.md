@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.61.6**: Brave panel: minimize no longer gets it stuck, and resizing the panel is easier.
 - **4.61.5**: Watch opens faster: Brave panel ready at once, Brave comes up when your mouse reaches the panel.
 - **4.61.4**: Tips like 'no effects to copy' are no longer sent as error reports.
 - **4.61.3**: Paste image no longer fails when another app is busy with the clipboard.
