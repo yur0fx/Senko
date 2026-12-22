@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.61.2**: Revert on a Sequence says how to undo it.
 - **4.61.1**: A missing custom background is a tip now, not an error report.
 - **4.61.0**: Feedback and error reports also reach Senko's maker as private GitHub issues, so problems get fixed faster.
 - **4.60.3**: Revert works again after Upscale, Frame interpolation and the Duplicate Frame Remover.
