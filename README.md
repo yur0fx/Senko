@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.62.4**: more detailed automatic error reports.
 - **4.62.3**: clearer message when a layer was deleted; error logs name the failing command.
 - **4.62.2**: Upscale / Interpolate work on parented clips again.
 - **4.62.1**: Decomp fixed on AE 2021 and never deletes a precomp when nothing comes back.
