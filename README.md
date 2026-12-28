@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.62.6**: Decomp works again in After Effects 24+ (no more 'Nothing came out, so the precomp stayed').
 - **4.62.5**: a remover tip no longer sent as an error report.
 - **4.62.4**: more detailed automatic error reports.
 - **4.62.3**: clearer message when a layer was deleted; error logs name the failing command.
