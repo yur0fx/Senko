@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.63.2**: A full disk says 'your disk is full' instead of ENOSPC.
 - **4.63.1**: Duplicate Frame Remover Finish no longer fails with 'Value -0 out of range'.
 - **4.63.0**: PC speed test. Senko times your PC once, then every Auto setting fits your hardware (Customize > Performance > Test this PC).
 - **4.62.7**: Graph Apply says why it can't find the keyframes; skipped-layer tips are no longer sent as error reports.
