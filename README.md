@@ -44,6 +44,7 @@ AI models download the first time you use them, so the installer stays small.
 
 ## What's new
 
+- **4.63.4**: Graph Elastic/Bounce on Time Remap no longer fails with 'Value out of range'.
 - **4.63.3**: Opening another Senko panel no longer stops a running scan, Upscale, Object mask or Content fill.
 - **4.63.2**: A full disk says 'your disk is full' instead of ENOSPC.
 - **4.63.1**: Duplicate Frame Remover Finish no longer fails with 'Value -0 out of range'.
